@@ -1,0 +1,2 @@
+# Myspecialbot
+Trading bot
